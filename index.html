@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>First page</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, pink, #ff4d6d);
+        font-family: 'Poppins', sans-serif;
+        overflow: hidden;
+    }
+
+    /* Floating Hearts */
+    .heart {
+        position: absolute;
+        color: rgba(255,255,255,0.9);
+        font-size: 30px;
+        animation: float 6s infinite ease-in-out;
+    }
+    @keyframes float {
+        0% {transform: translateY(0);}
+        100% {transform: translateY(-800px);}
+    }
+
+    /* Book */
+    .book {
+        width: 300px;
+        height: 420px;
+        perspective: 1000px;
+    }
+    .cover {
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(145deg, #ff99b4, #ff4d6d);
+        border-radius: 20px;
+        box-shadow: 0 15px 25px rgba(0,0,0,0.4);
+        transform-style: preserve-3d;
+        transform: rotateY(-20deg);
+        transition: 0.8s;
+        position: relative;
+    }
+    .cover:hover {
+        transform: rotateY(0deg);
+    }
+
+    .title {
+        position: absolute;
+        color: #ff4d6d;
+        top: 30%;
+        width: 100%;
+        text-align: center;
+        color: white;
+        font-size: 35px;
+        font-weight: bold;
+        text-shadow: 2px 2px 10px rgba(0,0,0,0.4);
+    }
+
+    .hug {
+        position: absolute;
+        bottom: 25%;
+        width: 100%;
+        text-align: center;
+        font-size: 22px;
+        color: #fff;
+    }
+
+    .enter-btn {
+        position: absolute;
+        bottom: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 12px 30px;
+        background: white;
+        color: #ff4d6d;
+        font-weight: bold;
+        border-radius: 30px;
+        text-decoration: none;
+        font-size: 18px;
+        box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+        transition: 0.3s;
+    }
+    .enter-btn:hover {
+        background: #ffe2e9;
+        transform: translateX(-50%) scale(1.08);
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Floating hearts -->
+<span class="heart" style="left:10%; animation-delay:0s;">❤</span>
+<span class="heart" style="left:30%; animation-delay:1s;">💖</span>
+<span class="heart" style="left:50%; animation-delay:2s;">💕</span>
+<span class="heart" style="left:70%; animation-delay:3s;">💗</span>
+<span class="heart" style="left:85%; animation-delay:4s;">💞</span>
+
+<!-- 3D Book -->
+<div class="book">
+    <div class="cover">
+        <div class="title">For My Diuuuu💞</div>
+        <div class="hug">Happiest 3 Years Of Journey🤗💖</div>
+
+        <a class="enter-btn" href="MD.html">Next →</a>
+    </div>
+</div>
+
+</body>
+</html>
+

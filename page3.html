@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Third page💖</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ff4d6d, #ff99ac, #ffc2d1);
+        overflow: hidden;
+    }
+
+    /* Glowing background animation */
+    body::before {
+        content: "";
+        position: absolute;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(255,255,255,0.2), transparent);
+        animation: glow 6s infinite linear;
+    }
+
+    @keyframes glow {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+    }
+
+    .container {
+        position: relative;
+        text-align: center;
+        padding: 40px;
+        border-radius: 20px;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 0 30px rgba(255, 255, 255, 0.5);
+        color: white;
+        max-width: 500px;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        text-shadow: 0 0 10px white;
+    }
+
+    p {
+        font-size: 1.2rem;
+        line-height: 1.6;
+    }
+
+    .heart {
+        font-size: 4rem;
+        right:20px;
+        animation: heartbeat 1.2s infinite;
+        display: inline-block;
+    }
+
+    @keyframes heartbeat {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.3); }
+    }
+
+    /* Floating emojis */
+    .emoji {
+        position: absolute;
+        font-size: 24px;
+        animation: floatUp 6s linear infinite;
+    }
+
+    @keyframes floatUp {
+        0% {
+            transform: translateY(100vh);
+            opacity: 0;
+        }
+        50% { opacity: 1; }
+        100% {
+            transform: translateY(-10vh);
+            opacity: 0;
+        }
+    }
+
+    .nav-btns {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 30px; /* equal spacing left & right */
+    box-sizing: border-box;
+}
+
+    .btn {
+    padding: 12px 28px;
+    background: #ff4d6d;
+    color: white;
+    font-weight: bold;
+    border-radius: 30px;
+    text-decoration: none;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+    .btn:hover {
+        transform: scale(1.1);
+        background: #ff8fab;
+    }
+
+</style>
+</head>
+
+<body>
+    <audio id="bgMusic" loop>
+        <source src="song/tumtak.mp3" type="audio/mpeg">
+    </audio>
+
+<button onclick="playMusic()" 
+style="position:absolute; top: 400pxpx; right:340px; padding:10px 20px; border:none; border-radius:20px; background:#ff4d6d; color:white; font-weight:bold; cursor:pointer;">
+💖 Play Music
+</button>
+
+<script>
+function playMusic() {
+    const music = document.getElementById("bgMusic");
+    music.play();
+}
+</script>
+
+<div class="container">
+    <h1>Happy 3 Years
+        <br> ❤️🤗♾️🧿</h1>
+    <p>
+        These 3 years with you have been the most beautiful part of my life 💖🌎🤗♾️🧿<br><br>
+        Every moment, every chatting, every calls and video calls, every laugh, every meet means everything to me ❤️🌎🤗♾️🧿.<br><br>
+        I promise to love you forever, ever and always ❤️🤗♾️🧿<br><br>
+        You are myyy today, myyy tomorrow, and myyy forever love 💕🌎🤗♾️🧿
+    </p>
+    <div class="heart">❤️</div>
+
+
+<!-- Floating Emojis -->
+<div class="emoji" style="left:10%; animation-delay:0s;">❤️</div>
+<div class="emoji" style="left:30%; animation-delay:2s;">💖</div>
+<div class="emoji" style="left:50%; animation-delay:4s;">🤗</div>
+<div class="emoji" style="left:70%; animation-delay:1s;">💕</div>
+<div class="emoji" style="left:90%; animation-delay:3s;">💘</div>
+
+        <div class="nav-btn">
+            <a href="MD.html" class="btn">⬅Previous</a>
+            <a href="page4.html" class="btn">Next➡</a>
+        </div>
+</div>
+</body>
+</html>
